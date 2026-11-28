@@ -22,7 +22,6 @@ install:
     - pipewire-plugin-libcamera
 
     # Files / Filesystems / Network Shares
-    - gvfs-archive
     - gvfs-mtp
     - gvfs-nfs
     - gvfs-smb
