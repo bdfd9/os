@@ -27,4 +27,7 @@ install:
     - plasma-discover
     - plasma-discover-libs
     - plasma-wallpapers-dynamic
+    - plasma-discover-flatpak
+    - plasma-discover-rpm-ostree
+    - plasma-discover-notifier
     - qt6-qtlocation
