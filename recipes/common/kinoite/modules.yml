@@ -5,9 +5,4 @@ modules:
     files:
       - source: system/kinoite
         destination: /
-
   - from-file: common/kinoite/packages.yml
-  - type: script
-    scripts:
-      - kinoite/remove-krunner-appstream.sh
-      - kinoite/systemsettings-standard-malloc.sh

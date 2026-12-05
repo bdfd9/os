@@ -2,12 +2,15 @@
 
 name: kinoite-nvidia-open
 description: "This is my personal OS image."
-base-image: ghcr.io/bdfd9/kinoite-main
+base-image: ghcr.io/secureblue/kinoite-nvidia-open-hardened
 image-version: 45
 
 platforms:
   - linux/amd64
 
 modules:
-  - from-file: common/nvidia/modules.yml
+  - from-file: common/common-modules.yml
+  - from-file: common/desktop/modules.yml
+  - from-file: common/kinoite/modules.yml
+  - from-file: common/proprietary-modules.yml
   - from-file: common/final-modules.yml
