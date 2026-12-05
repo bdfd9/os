@@ -31,7 +31,6 @@ jobs:
 
   kinoite-nvidia:
     name: Build kinoite nvidia
-    needs: kinoite-main
     permissions:
       contents: read
       actions: read
