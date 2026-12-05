@@ -107,6 +107,9 @@ install:
     - mecab-ipadic
     - tesseract-langpack-jpn
 
+    - plasma-discover
+    - plasma-discover-libs
+
 remove:
   packages:
     - firefox

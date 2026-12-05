@@ -9,4 +9,5 @@ modules:
           type: file
           destination: /tmp/certs/private_key.priv
     scripts:
+      - final/regenerate-initramfs.sh
       - final/sign-kernel-and-modules.sh
